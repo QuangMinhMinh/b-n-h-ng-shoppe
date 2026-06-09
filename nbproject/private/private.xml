@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/web/css/style.css</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/src/java/controller/HomeController.java</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/web/includes/footer.jsp</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/src/java/controller/LoginController.java</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/web/order-success.jsp</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/src/java/dal/Accessible.java</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/src/java/model/CartItem.java</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/web/product-portfolio.jsp</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/web/my-orders.jsp</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/web/index.html</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/web/checkout.jsp</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/src/java/dal/ConnectDB.java</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/src/java/controller/AccountController.java</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/web/admin/dashboard.jsp</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/src/java/dal/OrderDAO.java</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/src/java/model/Order.java</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/web/admin/products.jsp</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/src/java/controller/ProductController.java</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/src/java/dal/CategoryDAO.java</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/web/includes/header.jsp</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/web/login.jsp</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/web/order.jsp</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/src/java/controller/CheckoutController.java</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/src/java/controller/CategoryController.java</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/src/java/controller/MyOrdersController.java</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/web/index.jsp</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/src/java/controller/CartController.java</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/src/java/controller/OrderController.java</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/src/java/model/Product.java</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/web/META-INF/context.xml</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/src/java/dal/AccountDAO.java</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/src/java/dal/ProductDAO.java</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/web/product-details.jsp</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/src/java/model/Cart.java</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/web/admin/product-form.jsp</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/src/java/controller/LogoutController.java</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/src/java/controller/PlaceOrderController.java</file>
+            <file>file:/D:/Ky4fpt/PRJ/Workshop/web/WEB-INF/web.xml</file>
+        </group>
+    </open-files>
+</project-private>

@@ -1,0 +1,123 @@
+/* Product card hover effects */
+.product-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.product-card .card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.product-card .price-original {
+    text-decoration: line-through;
+    color: #6c757d;
+    font-size: 0.9em;
+}
+
+.product-card .price-discounted {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+/* Table responsive adjustments */
+.table-container {
+    overflow-x: auto;
+}
+
+.table th {
+    white-space: nowrap;
+}
+
+.table td img.thumbnail {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* Navbar brand */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+/* Product details page */
+.product-detail-img {
+    max-height: 450px;
+    object-fit: contain;
+    width: 100%;
+}
+
+/* Login page */
+.login-wrapper {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+}
+
+/* Admin dashboard */
+.dashboard-card {
+    border-left: 4px solid #0d6efd;
+    transition: box-shadow 0.2s ease;
+}
+
+.dashboard-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Pagination */
+.pagination-wrapper {
+    margin-top: 1.5rem;
+}
+
+/* Footer */
+footer {
+    background-color: #f8f9fa;
+    border-top: 1px solid #dee2e6;
+    margin-top: auto;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+/*-----------------------------------*/
+.cart-icon{
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    background: #e53935;
+    color: white;
+    padding: 14px 18px;
+    border-radius: 50%;
+    font-size: 22px;
+    text-decoration: none;
+    transition: all 0.4s ease;
+    z-index: 100;
+}
+
+/* hover effect */
+.cart-icon:hover{
+   transform: scale(1.2) rotate(360deg);
+    background: linear-gradient(to right, #9932CC, #FF69B4);
+    color: #080807;
+    
+}
+
+.Apply:hover{
+    color: orange;
+}
+.btn-filter,
+.btn-outline-secondary{
+    width:100%;
+}
